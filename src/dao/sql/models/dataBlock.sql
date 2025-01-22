@@ -61,9 +61,9 @@ INSERT INTO typess (name_type, slug_type, image_link, type_type) VALUES
     ("Puerta corrediza con una ventana proyectante arriba", "pc-vpa", NULL, "door");
 
 INSERT INTO colors (name_color, slug_color, image_link) VALUES
+    ("Blanco", "blanco", "https://i.imgur.com/r8eLie3.jpeg"),
 	("Nogal", "nogal", "https://i.imgur.com/l6SlubL.jpeg"),
     ("Roble Dorado", "roble", "https://i.imgur.com/uyTe2kD.jpeg"),
-    ("Blanco", "blanco", "https://i.imgur.com/r8eLie3.jpeg"),
     ("Negro", "negro", "https://i.imgur.com/7s8zMoo.jpeg");
 
 INSERT INTO designs (name_design, slug_design, image_link) VALUES
@@ -73,7 +73,8 @@ INSERT INTO designs (name_design, slug_design, image_link) VALUES
 
 -- Ventanas
 -- Practicables
-INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    (1, 1, 1, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
+INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    
+    (1, 1, 1, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 1, 1, 2, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 1, 1, 3, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 1, 1, 4, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),

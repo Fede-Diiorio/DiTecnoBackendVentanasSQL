@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS products (
     id_opening INT NOT NULL,
     id_style INT NOT NULL,
     id_type INT NOT NULL,
-    id_color INT NOT NULL,
+    id_color INT NOT NULL DEFAULT 1,
     id_design INT,
     casement_quantity INT NOT NULL DEFAULT 1,
     casement_name VARCHAR(40),
