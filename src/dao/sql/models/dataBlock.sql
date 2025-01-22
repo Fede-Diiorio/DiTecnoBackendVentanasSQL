@@ -7,12 +7,12 @@ INSERT INTO opening (name_opening, slug_opening) VALUES
 	("Ventana paño fijo", "fija");
 
 INSERT INTO styles (name_style, slug_style, image_link, type_style) VALUES
-	("Practicable", "practicable", "https://i.imgur.com/6yGbmbX.gif", "window"),
-	("Oscilobatiente", "oscilobatiente", "https://i.imgur.com/6XHHERD.gif", "window"),
-	("Abatible", "abatible", "https://i.imgur.com/RejWUoR.gif", "window"),
-	("Proyectante", "proyectante", "https://i.imgur.com/usVSOuC.gif", "window"),
-	("Apertura corrediza", "corrediza", "https://i.imgur.com/lTNglsQ.gif", "window"),
-	("Ventana paño fijo", "fija", "https://i.imgur.com/L6n4Lbm.jpeg", "window"),
+	("Practicable", "practicable", "https://64.media.tumblr.com/13295b2ff80028191a68b56a248916ca/9be1313265eda626-6c/s400x600/157d1fb3a289a8ce5c7268c70b2da8ee85beccad.gifv", "window"),
+	("Oscilobatiente", "oscilobatiente", "https://64.media.tumblr.com/c97f8ea568bfc675234fad62e4288eb2/9be1313265eda626-c9/s400x600/2d7cd86d22bc60ad1d1accfe00b526249c5743cf.gifv", "window"),
+	("Abatible", "abatible", "https://64.media.tumblr.com/2e389bf74d3301c07c5e8fb17a630b74/9be1313265eda626-8f/s400x600/c00b270fcc34cb6723433f09e6dc46e416926be5.gifv", "window"),
+	("Proyectante", "proyectante", "https://64.media.tumblr.com/30e4269ec09929b26b2f33a8fff2fd25/9be1313265eda626-f4/s400x600/d760c5bfac40d5da6bc28cb597f9833fe38a4251.gifv", "window"),
+	("Apertura corrediza", "corrediza", "https://64.media.tumblr.com/75fd47c767ba8847c5f47c27fafb5160/9be1313265eda626-16/s400x600/19d73335b58999885eaba83a9e201f6ff1efa7fd.gifv", "window"),
+	("Ventana paño fijo", "fija", "https://64.media.tumblr.com/a1e0c87409fe19a57bcc318c40e20b49/bab015b8c0241aa5-b7/s500x750/0177bd93aa8a22bec549c271002477d9055ece93.jpg", "window"),
     ("Puerta simple", "simple", NULL, "door"),
     ("Puerta doble", "doble", NULL, "door"),
     ("Apertura corrediza", "p-corrediza", NULL, "door");
@@ -61,10 +61,10 @@ INSERT INTO typess (name_type, slug_type, image_link, type_type) VALUES
     ("Puerta corrediza con una ventana proyectante arriba", "pc-vpa", NULL, "door");
 
 INSERT INTO colors (name_color, slug_color, image_link) VALUES
-    ("Blanco", "blanco", "https://i.imgur.com/r8eLie3.jpeg"),
-	("Nogal", "nogal", "https://i.imgur.com/l6SlubL.jpeg"),
-    ("Roble Dorado", "roble", "https://i.imgur.com/uyTe2kD.jpeg"),
-    ("Negro", "negro", "https://i.imgur.com/7s8zMoo.jpeg");
+    ("Blanco", "blanco", "https://64.media.tumblr.com/93a4cf6a48d85c23c9c27306c843f971/36431dc681742c1b-e3/s400x600/d68333c8a72ddbe95c5fcc8145dbe8792c58f384.webp"),
+	("Nogal", "nogal", "https://64.media.tumblr.com/2d2dd5d6f3975ddcdc358fe109b43fcb/36431dc681742c1b-63/s400x600/327337cbcaf225c23727a7c9ea50f7dcb3018569.webp"),
+    ("Roble Dorado", "roble", "https://64.media.tumblr.com/24277785ade8b6730462fe638041cbb5/36431dc681742c1b-d1/s400x600/fe4cd37c3a9d3e8ac5d768f04b97c434534a8ea4.webp"),
+    ("Negro", "negro", "https://64.media.tumblr.com/e53d26e8966e65272c3713539e6fbbd1/36431dc681742c1b-4b/s400x600/9095eeb348a8d5d8cef2ade3045935bc0ed89b4f.webp");
 
 INSERT INTO designs (name_design, slug_design, image_link) VALUES
     ("Puerta de diseño 1", "design1", "https://static.vecteezy.com/system/resources/previews/014/901/728/original/external-door-icon-cartoon-home-exterior-vector.jpg"),
