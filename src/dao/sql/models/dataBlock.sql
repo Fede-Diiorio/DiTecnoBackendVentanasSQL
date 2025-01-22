@@ -180,3 +180,49 @@ INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity
     (4, 6, 23, 2, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
     (4, 6, 23, 3, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
     (4, 6, 23, 4, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window");
+
+-- Puertas
+-- Simples 1
+INSERT INTO products (
+    id_opening, id_style, id_type, id_color, id_design, casement_quantity, 
+    casement_name, min_height, max_height, min_width, max_width, 
+    min_width_casement, max_width_casement, min_height_casement, 
+    max_height_casement, product_type
+) 
+VALUES 
+(1, 7, 24, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 25, 1, 1, 4, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+(1, 7, 26, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+(1, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 29, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
+(1, 7, 30, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 31, 1, 1, 4, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+(1, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+(1, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+(1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door');
+
+INSERT INTO products (id_opening, id_style, id_type, id_color, id_design, casement_quantity, casement_name, min_height, max_height, min_width, max_width, min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type)
+SELECT 
+    id_opening, 
+    id_style, 
+    id_type, 
+    new_color_id AS id_color, 
+    id_design, 
+    casement_quantity, 
+    casement_name, 
+    min_height, 
+    max_height, 
+    min_width, 
+    max_width, 
+    min_width_casement, 
+    max_width_casement, 
+    min_height_casement, 
+    max_height_casement, 
+    product_type
+FROM 
+    products,
+    (SELECT 2 AS new_color_id UNION ALL SELECT 3 UNION ALL SELECT 4 ) AS colors
+WHERE 
+    id_color = 1;
