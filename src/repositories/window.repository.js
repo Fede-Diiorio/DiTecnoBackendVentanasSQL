@@ -3,7 +3,7 @@ import {
   OpeningDTO,
   StyleDTO,
   TypeDTO,
-  WindowTypeSpecificationDTO,
+  ProductSpecificationDTO,
 } from "../DTOs/index.js";
 import CustomError from "../utils/customErrors.js";
 
@@ -124,7 +124,7 @@ export default class WindowRepository {
         style,
         type
       );
-      const typeSpecificationPayload = new WindowTypeSpecificationDTO(
+      const typeSpecificationPayload = new ProductSpecificationDTO(
         typeSpecification
       );
 

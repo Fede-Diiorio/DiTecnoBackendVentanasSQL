@@ -4,7 +4,7 @@ import {
   StyleDTO,
   TypeDTO,
   DesignDTO,
-  DesignSpecificationDTO,
+  ProductSpecificationDTO,
 } from "../DTOs/index.js";
 import CustomError from "../utils/customErrors.js";
 
@@ -189,7 +189,7 @@ export default class DoorRepository {
         design
       );
 
-      return new DesignSpecificationDTO(typeSpecification);
+      return new ProductSpecificationDTO(typeSpecification);
     } catch (error) {
       throw CustomError.createError({
         name: error.name || "Error en tipo de aberturas.",

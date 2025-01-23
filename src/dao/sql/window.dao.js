@@ -21,10 +21,10 @@ export default class WindowDao {
     return types[0];
   }
 
-  async getTypeSpecification(opening, style, type) {
+  async getTypeSpecification(opening, style, type, design = null) {
     const [typeSpecification] = await db.query(
-      `CALL get_window_type_specification('window', ?, ?, ?)`,
-      [opening, style, type]
+      `CALL get_type_specification('window', ?, ?, ?, ?)`,
+      [opening, style, type, design]
     );
     return typeSpecification[0][0];
   }

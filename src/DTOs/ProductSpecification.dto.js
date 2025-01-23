@@ -1,10 +1,13 @@
-export default class WindowTypeSpecificationDTO {
+export default class ProductSpecificationDTO {
   constructor(data) {
-    this.id = data.id_type;
+    this.id = data.id_product;
     this.name = data.name_type;
     this.slug = data.slug_type;
-    this.image = data.image_link;
+    this.imageType = data.image_link_type;
+    this.design = data.name_design;
+    this.imageDesign = data.image_link_design;
     this.casementQuantity = data.casement_quantity;
+    this.casementName = data.casement_name;
     this.minHeight = parseFloat(data.min_height);
     this.maxHeight = parseFloat(data.max_height);
     this.minWidth = parseFloat(data.min_width);
