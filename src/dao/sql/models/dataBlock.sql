@@ -18,29 +18,35 @@ INSERT INTO styles (name_style, slug_style, image_link, type_style) VALUES
     ("Apertura corrediza", "p-corrediza", NULL, "door");
     
 INSERT INTO typess (name_type, slug_type, image_link, type_type) VALUES
+    -- Indice 1 ↓
     ("Practicable mano derecha", "practicable-hs-mi", "https://64.media.tumblr.com/e21a859afaa736c30bc5aa89bd403de6/90dafceded3582a4-75/s400x600/3fc1eb46ec1d2df8e7c8d13e2aeeee0191b82837.webp", "window"),
     ("Practicable mano derecha + paño fijo lateral", "practicable-hd-mi-2", "https://64.media.tumblr.com/3552361a0ae2b5af504b835836d85bfd/90dafceded3582a4-08/s400x600/89c1bf2e286396e4355a404a459a495b574ac5a8.webp", "window"),
     ("Practicable mano derecha + paño fijo inferior", "practicable-har-mi-2", "https://64.media.tumblr.com/afebb60f54ee83771138779ed1efe699/90dafceded3582a4-a4/s500x750/7b65d683a1e1125f35c40908b3c81da0b5644242.webp", "window"),
     ("Practicable mano izquierda", "practicable-hs-md", "https://64.media.tumblr.com/c0848930fdfab2d5ea88278d07ea5164/90dafceded3582a4-38/s400x600/4605c441f1e6017f9f33b66f2f067c6b7a918e51.webp", "window"),
     ("Practicable mano izquierda + paño fijo lateral", "practicable-hi-md-2", "https://64.media.tumblr.com/46d12cf5ace17f08a6ec7d48d5606195/90dafceded3582a4-48/s400x600/d0923eaa2d3ef39a6cd518604965948275edfefa.webp", "window"),
     ("Practicable mano izquierda + paño fijo inferior", "practicable-har-md-2", "https://64.media.tumblr.com/fea28562023fd8b64dbdb6cdc2cb7897/90dafceded3582a4-34/s500x750/481d6b1784ec7ca91eb252298fa566f3f43a3a85.webp", "window"),
+    -- Indice 7 ↓
     ("Oscilobatiente mano derecha", "oscilobatiente-hs-mi", "https://64.media.tumblr.com/fe4996e73023f032e7591b2f83bced3a/c2f449a53d0dd26d-18/s400x600/0dba52372f44f2b32b0d907f28a8a6aa1772a7fc.webp", "window"),
     ("Oscilobatiente mano derecha + paño fijo lateral", "oscilobatiente-hd-mi-2", "https://64.media.tumblr.com/9da82a3eb145c4fd121efda90b320d93/c2f449a53d0dd26d-d8/s400x600/66b4c817e9c56c8c367829e2b106d4fdf3af804b.webp", "window"),
     ("Oscilobatiente mano derecha + paño fijo inferior", "oscilobatiente-har-mi-2", "https://64.media.tumblr.com/895d06538e6e14780c9833482481cff3/c2f449a53d0dd26d-a1/s500x750/0d2554e8592c259af924210c352c1e67d8cac3e1.webp", "window"),
     ("Oscilobatiente mano izquierda", "oscilobatiente-hs-md", "https://64.media.tumblr.com/09526e28d6fc1f94aa1614877e865b8f/c2f449a53d0dd26d-65/s400x600/c3457a4cc2311f762d812bc1b3f613727f940932.webp", "window"),
     ("Oscilobatiente mano izquierda + paño fijo lateral", "oscilobatiente-hi-md-2", "https://64.media.tumblr.com/ac9de6ad89dc505019c44fd434827414/c2f449a53d0dd26d-20/s400x600/da61cd3defcdbf9cbe279088b3954b918f9c9a3f.webp", "window"),
     ("Oscilobatiente mano izquierda + paño fijo inferior", "oscilobatiente-har-md-2", "hhttps://64.media.tumblr.com/2734b5d9cba31517f4d9975184eae378/c2f449a53d0dd26d-82/s500x750/28d3707d9606b56c299acb869a5452abb3bcdef6.webp", "window"),
+    -- Indice 13 ↓
     ("Abatible + Paño fijo inferior", "abatible-abpfi-2", "https://64.media.tumblr.com/eb30bfbed5a730c6d116070ec5df017f/9a943dd426fbcb14-55/s500x750/24f4a4d8d7e5bbbb261086ccb2accd5d25bbddd7.jpg", "window"),
     ("Abatible derecha + Paño fijo", "abatible-abpfli-2", "https://64.media.tumblr.com/1bc32e9a4e67c1910dd0b42a0cfebb8a/9a943dd426fbcb14-a4/s400x600/d05ba0bb974e10f0d053c9264688ba7d3ab18052.jpg", "window"),
     ("Abatible izquierda + Paño fijo", "abatible-abpfld-2", "https://64.media.tumblr.com/43e1201cb8719abf2e67372f385c1cf1/9a943dd426fbcb14-54/s400x600/3e5efb69b02d230c034580f7791ffe04c29c9edb.jpg", "window"),
     ("Abatible", "abatible-ab", "https://64.media.tumblr.com/d1ba6d6e890bc414150a547d1e5bdb58/9a943dd426fbcb14-75/s400x600/14b211397a75e3b49634a7383f6e46123797625a.jpg", "window"),
+    -- Indice 17 ↓
     ("Proyectable a la derecha + paño fijo inferior + paño fijo lateral", "proyectable-hdar-3", "https://64.media.tumblr.com/682a933c1ca66ca9dfbfb1337709039f/02f8caf00b0ba6ff-aa/s400x600/e1df7febd9bca3c0f5d19e098b70025f73c6702f.webp", "window"),
     ("Proyectable a la derecha + paño fijo lateral", "proyectable-hd-2", "https://64.media.tumblr.com/8fccceb3ea6cd3f82a3a43c2c4f0d6fa/02f8caf00b0ba6ff-e0/s400x600/6f86f49efdc12afb491c2b3cfd09c15a8f732303.webp", "window"),
     ("Proyectable a la izquierda + paño fijo inferior + paño fijo lateral", "proyectable-hiar-3", "https://64.media.tumblr.com/749fa0ee0ffe883ab4b5be72cce05f42/02f8caf00b0ba6ff-c2/s400x600/c98c8853711ebe7fe9683f34689ac12539f9a874.webp", "window"),
     ("Proyectable a la izquierda + paño fijo lateral", "proyectable-hi-2", "https://64.media.tumblr.com/b5bc2929364bb8cb9c2f9c9f4e75e29b/02f8caf00b0ba6ff-72/s540x810/0966ede157b4515f11cb6efcc3ffc1337cdd2d05.webp", "window"),
     ("Proyectable simple", "proyectable-hs-1", "https://64.media.tumblr.com/edfb91e945d24fc472d7b1a3444e45b4/02f8caf00b0ba6ff-6a/s400x600/a348b7408898334f08dfa47146650339375ae5ca.webp", "window"),
+    -- Indice 22 ↓
     ("Dos paños móviles", "moviles-hc", NULL, "window"),
     ("Una hoja fija", "fija-hf", NULL, "window"),
+    -- Indice 24 ↓
     ("Puerta mano derecha + paño fijo en la hoja", "ps-md-pfeh", "https://64.media.tumblr.com/299619e1731ebc802607f81f88f9a36a/82c985243ead22d2-16/s250x400/eb316fbdce470c359d750913b341e31748bc62ec.pnj", "door"),
     ("Puerta mano derecha + paño fijo lateral recortado", "ps-md-pflr", "https://64.media.tumblr.com/5abdbdc9ac6d015cfb72f324f16ad5c5/82c985243ead22d2-5a/s250x400/23d689077818e1f596c8897cad4eefd1e5ed446e.pnj", "door"),
     ("Puerta mano derecha + paño fijo lateral", "ps-md-pfl", "https://64.media.tumblr.com/e4f6c64686d570e3d44311f5ab49161f/82c985243ead22d2-79/s250x400/28669bd02948055bd43e3d5cacb0cbb6c065b862.pnj", "door"),
@@ -53,9 +59,11 @@ INSERT INTO typess (name_type, slug_type, image_link, type_type) VALUES
     ("Puerta mano izquierda + paño fijo superior", "ps-mi-pfs", "https://64.media.tumblr.com/ba856176880f06390096e9b96c0759b9/82c985243ead22d2-ac/s250x400/6de94ddfd4ed8b959df12c2c01abde58f3089e37.pnj", "door"),
     ("Puerta mano izquierda dividida", "ps-mi-d", "https://64.media.tumblr.com/67f332eaca3838779ccf30b62ed1529c/82c985243ead22d2-71/s250x400/df61f36f1d48a659c8744589ffc81f39ea7acae6.pnj", "door"),
     ("Puerta mano izquierda", "ps-mi", "https://64.media.tumblr.com/0c1316f66b8f394f8713870daab6610d/82c985243ead22d2-d8/s250x400/c9e6bf620c236f0149d63f139d4cb3b9067c5d29.pnj", "door"),
+    -- Indice 36 ↓
     ("Puerta doble", "pd", NULL, "door"),
     ("Puerta doble con ventanas laterales", "pd-vl", NULL, "door"),
     ("Puerta doble con ventana fija arriba", "pd-vfa", NULL, "door"),
+    -- Indice 39 ↓
     ("Puerta corrediza simple", "pc-s", NULL, "door"),
     ("Puerta corrediza con una ventana fija arriba", "pc-vfa", NULL, "door"),
     ("Puerta corrediza con una ventana proyectante arriba", "pc-vpa", NULL, "door");
@@ -106,31 +114,31 @@ INSERT INTO products (
 ) 
 VALUES 
     (1, 7, 24, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (1, 7, 25, 1, 1, 4, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+    (1, 7, 25, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
     (1, 7, 26, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (1, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (1, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+    (1, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
+    (1, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
     (1, 7, 29, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
     (1, 7, 30, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (1, 7, 31, 1, 1, 4, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+    (1, 7, 31, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
     (1, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (1, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (1, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+    (1, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
+    (1, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
     (1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia adentro ↑
     (1, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (1, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
     (1, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles hacia adentro ↑
     (2, 7, 24, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 25, 1, 1, 4, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+    (2, 7, 25, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
     (2, 7, 26, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (2, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+    (2, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
+    (2, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
     (2, 7, 29, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
     (2, 7, 30, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 31, 1, 1, 4, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
+    (2, 7, 31, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
     (2, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (2, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
+    (2, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
+    (2, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
     (2, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia afuera ↑
     (2, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (2, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
