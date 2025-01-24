@@ -72,114 +72,30 @@ INSERT INTO designs (name_design, slug_design, image_link) VALUES
     ("Puerta de diseño 3", "design3", "https://static.vecteezy.com/system/resources/previews/014/901/728/original/external-door-icon-cartoon-home-exterior-vector.jpg");
 
 -- Ventanas
--- Practicables
 INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    
     (1, 1, 1, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 1, 2, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 1, 3, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 1, 4, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 1, 2, 1, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 2, 2, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 2, 3, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 2, 4, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
     (1, 1, 3, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 3, 2, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 3, 3, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 3, 4, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
     (1, 1, 4, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 4, 2, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 4, 3, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 1, 4, 4, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 1, 5, 1, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 5, 2, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 5, 3, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 5, 4, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 6, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 6, 2, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 6, 3, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 1, 6, 4, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window");
-
--- Ventanas
--- Oscilobatientes
-INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    (1, 2, 7, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 7, 2, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 7, 3, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 7, 4, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
+    (1, 1, 6, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"), -- Practicables ↑
+    (1, 2, 7, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 2, 8, 1, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 8, 2, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 8, 3, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 8, 4, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
     (1, 2, 9, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 9, 2, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 9, 3, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 9, 4, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
     (1, 2, 10, 1, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 10, 2, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 10, 3, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
-    (1, 2, 10, 4, 1, 0.5, 1.5, 0.5, 0.75, NULL, NULL, NULL, NULL, "window"),
     (1, 2, 11, 1, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 11, 2, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 11, 3, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 11, 4, 2, 0.5, 1.5, 0.5, 1.5, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 12, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 12, 2, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 12, 3, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"),
-    (1, 2, 12, 4, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window");
-
--- Ventanas
--- Abatibles
-INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    (1, 3, 13, 1, 2, 8.90, 8.9, 9.0, 9.1, 9.2, 9.3, NULL, NULL, "window"),
-    (1, 3, 13, 2, 2, 8.90, 8.9, 9.0, 9.1, 9.2, 9.3, NULL, NULL, "window"),
-    (1, 3, 13, 3, 2, 8.90, 8.9, 9.0, 9.1, 9.2, 9.3, NULL, NULL, "window"),
-    (1, 3, 13, 4, 2, 8.90, 8.9, 9.0, 9.1, 9.2, 9.3, NULL, NULL, "window"),
+    (1, 2, 12, 1, 2, 0.7, 2.05, 0.5, 0.75, 0.5, 0.75, NULL, NULL, "window"), -- Oscilobatientes ↑ 
+    (1, 3, 13, 1, 2, 8.90, 8.9, 9.0, 9.1, 9.2, 9.3, NULL, NULL, "window"),
     (1, 3, 14, 1, 2, 9.4, 1.5, 9.5, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 14, 2, 2, 9.4, 1.5, 9.5, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 14, 3, 2, 9.4, 1.5, 9.5, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 14, 4, 2, 9.4, 1.5, 9.5, 2.4, 0.5, 1, NULL, NULL, "window"),
     (1, 3, 15, 1, 2, 9.6, 1.5, 9.7, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 15, 2, 2, 9.6, 1.5, 9.7, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 15, 3, 2, 9.6, 1.5, 9.7, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 15, 4, 2, 9.6, 1.5, 9.7, 2.4, 0.5, 1, NULL, NULL, "window"),
-    (1, 3, 16, 1, 1, 9.8, 1.5, 0.5, 9.9, NULL, NULL, NULL, NULL, "window"),
-    (1, 3, 16, 2, 1, 9.8, 1.5, 0.5, 9.9, NULL, NULL, NULL, NULL, "window"),
-    (1, 3, 16, 3, 1, 9.8, 1.5, 0.5, 9.9, NULL, NULL, NULL, NULL, "window"),
-    (1, 3, 16, 4, 1, 9.8, 1.5, 0.5, 9.9, NULL, NULL, NULL, NULL, "window");
-
--- Ventanas
--- Proyectantes
-INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES    
-	(2, 4, 17, 1, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 17, 2, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 17, 3, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 17, 4, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
+    (1, 3, 16, 1, 1, 9.8, 1.5, 0.5, 9.9, NULL, NULL, NULL, NULL, "window"), -- Abatibles ↑
+    (2, 4, 17, 1, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
     (2, 4, 18, 1, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 18, 2, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 18, 3, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 18, 4, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
     (2, 4, 19, 1, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 19, 2, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 19, 3, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
-    (2, 4, 19, 4, 3, 1, 2, 1, 2, 0.5, 0.8, 0.5, 0.75, "window"),
     (2, 4, 20, 1, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 20, 2, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 20, 3, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 20, 4, 2, 0.5, 1.2, 1, 1.5, 0.5, 0.8, NULL, NULL, "window"),
-    (2, 4, 21, 1, 1, 0.5, 1.2, 0.5, 0.8, NULL, NULL, NULL, NULL, "window"),
-    (2, 4, 21, 2, 1, 0.5, 1.2, 0.5, 0.8, NULL, NULL, NULL, NULL, "window"),
-    (2, 4, 21, 3, 1, 0.5, 1.2, 0.5, 0.8, NULL, NULL, NULL, NULL, "window"),
-    (2, 4, 21, 4, 1, 0.5, 1.2, 0.5, 0.8, NULL, NULL, NULL, NULL, "window");
-
--- Ventanas
--- Corredizas y fijas
-INSERT INTO products (id_opening, id_style, id_type, id_color, casement_quantity,min_height, max_height, min_width, max_width,min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type) VALUES
-    (3, 5, 22, 1, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (3, 5, 22, 2, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (3, 5, 22, 3, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (3, 5, 22, 4, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (4, 6, 23, 1, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (4, 6, 23, 2, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (4, 6, 23, 3, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"),
-    (4, 6, 23, 4, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window");
+    (2, 4, 21, 1, 1, 0.5, 1.2, 0.5, 0.8, NULL, NULL, NULL, NULL, "window"),  -- Proyectantes ↑
+    (3, 5, 22, 1, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"), -- Corredizas
+    (4, 6, 23, 1, 1, 0.5, 2, 0.5, 2, NULL, NULL, NULL, NULL, "window"); -- Fijas
 
 -- Puertas
 INSERT INTO products (
@@ -200,10 +116,10 @@ VALUES
     (1, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
     (1, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
     (1, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
+    (1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia adentro ↑
     (1, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (1, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
-    (1, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'),
+    (1, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles hacia adentro ↑
     (2, 7, 24, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
     (2, 7, 25, 1, 1, 4, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
     (2, 7, 26, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
@@ -215,13 +131,13 @@ VALUES
     (2, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
     (2, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
     (2, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
+    (2, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia afuera ↑
     (2, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (2, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
-    (2, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'),
+    (2, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles hacia afuera ↑
     (3, 9, 39, 1, 1, 1, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (3, 9, 40, 1, 1, 2, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'),
-    (3, 9, 41, 1, 1, 2, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door');
+    (3, 9, 41, 1, 1, 2, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'); -- Corredizas ↑
 
 -- Puertas
 -- Insercion de colores 
@@ -247,8 +163,7 @@ FROM
     products,
     (SELECT 2 AS new_color_id UNION ALL SELECT 3 UNION ALL SELECT 4 ) AS colors
 WHERE 
-    id_color = 1
-AND product_type = 'door';
+    id_color = 1;
 
 -- Puertas
 -- Insercion de diseños
@@ -276,3 +191,5 @@ FROM
 WHERE
     id_design = 1
 AND product_type = 'door';
+
+SELECT count(*) FROM products;
