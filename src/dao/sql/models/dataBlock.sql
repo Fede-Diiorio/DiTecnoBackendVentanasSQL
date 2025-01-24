@@ -155,7 +155,7 @@ SELECT
     product_type
 FROM 
     products,
-    (SELECT 1 AS new_id_opening ) AS opening
+    (SELECT 2 AS new_id_opening ) AS opening
 WHERE 
     id_opening = 1
 AND

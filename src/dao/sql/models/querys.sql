@@ -12,7 +12,9 @@ BEGIN
     GROUP BY 
         o.id_opening, 
         o.name_opening, 
-        o.slug_opening;
+        o.slug_opening
+	ORDER BY
+		o.id_opening;
 END;
 
 //
