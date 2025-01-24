@@ -124,28 +124,42 @@ VALUES
     (1, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
     (1, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
     (1, 7, 34, 1, 1, 2, 'Alto panel [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
-    (1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia adentro ↑
+    (1, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples  ↑
     (1, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (1, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
-    (1, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles hacia adentro ↑
-    (2, 7, 24, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 25, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
-    (2, 7, 26, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (2, 7, 27, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
-    (2, 7, 28, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
-    (2, 7, 29, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'),
-    (2, 7, 30, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, NULL, NULL, NULL, NULL, 'door'),
-    (2, 7, 31, 1, 1, 3, 'Alto del paño fijo [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, 1, 1.70, 'door'),
-    (2, 7, 32, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 1.50, 3.00, 0.70, 1.00, NULL, NULL, 'door'),
-    (2, 7, 33, 1, 1, 2, 'Medida de hoja [metros]', 2.20, 2.50, 0.70, 1.00, 2, 2.1, NULL, NULL, 'door'),
-    (2, 7, 34, 1, 1, 2, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1, 1.8, NULL, NULL, 'door'),
-    (2, 7, 35, 1, 1, 1, 'Medida de hoja [metros]', 2.00, 2.10, 0.70, 1.00, 1.00, 1.80, NULL, NULL, 'door'), -- Siemples hacia afuera ↑
-    (2, 8, 36, 1, 1, 2, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
-    (2, 8, 37, 1, 1, 4, 'Medida de hoja [metros]', 2, 2.1, 2, 4, 0.7, 1, NULL, NULL, 'door'),
-    (2, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles hacia afuera ↑
+    (1, 8, 38, 1, 1, 3, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'), -- Dobles  ↑
     (3, 9, 39, 1, 1, 1, 'Medida de hoja [metros]', 2, 2.1, 1.4, 2, NULL, NULL, NULL, NULL, 'door'),
     (3, 9, 40, 1, 1, 2, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'),
     (3, 9, 41, 1, 1, 2, 'Medida de hoja [metros]', 2.2, 2.5, 1.4, 2, 0.7, 1, 0.1, 0.4, 'door'); -- Corredizas ↑
+
+
+-- Puertas
+-- Inserción de apertura hacia adentro
+INSERT INTO products (id_opening, id_style, id_type, id_color, id_design, casement_quantity, casement_name, min_height, max_height, min_width, max_width, min_width_casement, max_width_casement, min_height_casement, max_height_casement, product_type)
+SELECT 
+    new_id_opening AS id_opening, 
+    id_style, 
+    id_type, 
+    id_color, 
+    id_design, 
+    casement_quantity, 
+    casement_name, 
+    min_height, 
+    max_height, 
+    min_width, 
+    max_width, 
+    min_width_casement, 
+    max_width_casement, 
+    min_height_casement, 
+    max_height_casement, 
+    product_type
+FROM 
+    products,
+    (SELECT 1 AS new_id_opening ) AS opening
+WHERE 
+    id_opening = 1
+AND
+    product_type = 'door';
 
 -- Puertas
 -- Insercion de colores 
