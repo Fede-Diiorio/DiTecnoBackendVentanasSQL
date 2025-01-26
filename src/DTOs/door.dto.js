@@ -3,7 +3,7 @@ export default class DoorDTO {
     this.product = data.product;
     this.productName = type.name;
     this.opening = data.opening;
-    this.image = type.image;
+    this.image = type.imageType;
     this.design = data.design;
     this.colors = data.colors;
     this.width = `${data.width} m`;

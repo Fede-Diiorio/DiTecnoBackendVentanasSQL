@@ -2,7 +2,7 @@ export default class WindowDTO {
   constructor(data, type) {
     this.product = data.product;
     this.opening = data.opening;
-    this.image = type.image;
+    this.image = type.imageType;
     this.style = data.style;
     this.colors = data.colors;
     this.width = `${data.width} m`;
