@@ -11,7 +11,7 @@ import {
   SupportRouter,
 } from "./routers/index.js";
 
-//Middleware
+// Middleware
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 

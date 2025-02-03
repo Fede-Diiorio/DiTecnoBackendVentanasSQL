@@ -11,5 +11,6 @@ export default class WindowDTO {
     this.casement2 = data.casement2 ? `${data.casement2} m` : "No requerido";
     this.glassType = data.glassType;
     this.quantity = data.quantity;
+    this.casementName = type.casementName;
   }
 }

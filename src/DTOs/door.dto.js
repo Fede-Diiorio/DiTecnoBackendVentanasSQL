@@ -12,5 +12,6 @@ export default class DoorDTO {
     this.casement2 = data.casement2 ? `${data.casement2} m` : "No requerido";
     this.casement3 = data.casement3 ? `${data.casement3} m` : "No requerido";
     this.quantity = data.quantity;
+    this.casementName = type.casementName;
   }
 }
