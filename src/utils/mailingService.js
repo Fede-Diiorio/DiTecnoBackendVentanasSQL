@@ -27,22 +27,23 @@ export default class MailingService {
               : "Alto de hoja [metros]";
             return `
                     <div style="border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; display: inline-block; width: 25%; vertical-align: top;">
-                        <h3 style="color: #333; text-align: center;">${product.productName} apertura ${product.opening}</h3>
-                        <div style="display: inline-block; width: 100%;">
-                            <div style="width: 25%; display: inline-block; vertical-align: top;">
-                                <img src="${product.image}" alt="Imagen de ${product.product} ${product.opening}" style="max-width: 100%; height: auto;" />
-                            </div>
-                            <div style="width: 58%; display: inline-block; vertical-align: top;">
-                                <p style="margin: 5px 0;"><strong>Tipo de diseño: </strong>${product.design}</p>
-                                <p style="margin: 5px 0;"><strong>Ancho: </strong>${product.width}</p>
-                                <p style="margin: 5px 0;"><strong>Alto: </strong>${product.height}</p>
-                                <p style="margin: 5px 0;"><strong>Medida de hoja [metros]: </strong>${product.casement}</p>
-                                <p style="margin: 5px 0;"><strong>${fieldName}: </strong>${product.casement2}</p>
-                                <p style="margin: 5px 0;"><strong>Otra medida [metros]: </strong>${product.casement3}</p>
-                                <p style="margin: 5px 0;"><strong>Cantidad: </strong>${product.quantity}</p>
-                                <p style="margin: 5px 0;"><strong>Colores requeridos: </strong>${colors}</p>
-                            </div>
+                      <h3 style="color: #333; text-align: center;">${product.productName} apertura ${product.opening}</h3>
+                      <div style="display: inline-block; width: 100%;">
+                        <div style="width: 25%; display: inline-block; vertical-align: top;">
+                          <img src="${product.image}" alt="Imagen de ${product.product} ${product.opening}" style="max-width: 100%; height: auto;" />
                         </div>
+                        <div style="width: 58%; display: inline-block; vertical-align: top;">
+                            <p style="margin: 5px 0;"><strong>Tipo de diseño: </strong>${product.design}</p>
+                            <p style="margin: 5px 0;"><strong>Ancho: </strong>${product.width}</p>
+                            <p style="margin: 5px 0;"><strong>Alto: </strong>${product.height}</p>
+                            <p style="margin: 5px 0;"><strong>Medida de hoja [metros]: </strong>${product.casement}</p>
+                            <p style="margin: 5px 0;"><strong>${fieldName}: </strong>${product.casement2}</p>
+                            <p style="margin: 5px 0;"><strong>Otra medida [metros]: </strong>${product.casement3}</p>
+                            <p style="margin: 5px 0;"><strong>Cantidad: </strong>${product.quantity}</p>
+                            <p style="margin: 5px 0;"><strong>Colores requeridos: </strong>${colors}</p>
+                        </div>
+                      </div>
+                      <a href="${product.image}">Imagen</a>
                     </div>
                     `;
           } else if (product.product === "ventana") {
@@ -66,6 +67,7 @@ export default class MailingService {
                                 <p style="margin: 5px 0;"><strong>Colores requeridos: </strong>${colors}</p>
                             </div>
                         </div>
+                        <a href="${product.image}">Imagen</a>
                     </div>
                     `;
           }
