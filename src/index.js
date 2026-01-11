@@ -29,7 +29,6 @@ import {
   ColorRouter,
   DoorRouter,
   OrderRouter,
-  SupportRouter,
 } from "./routers/index.js";
 
 // Routes
@@ -37,7 +36,6 @@ app.use("/api/ventana", WindowRouter);
 app.use("/api/colores", ColorRouter);
 app.use("/api/puerta", DoorRouter);
 app.use("/api/orden", OrderRouter);
-app.use("/api/support", SupportRouter);
 
 // Iniciar el servidor
 const PORT = process.env.APP_PORT || 3000;
